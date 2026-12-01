@@ -1,9 +1,9 @@
 {
-  "versionCode": 187,
-  "versionName": "2.6.43",
+  "versionCode": 188,
+  "versionName": "2.6.44",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.43 (build 187): пропуск заставок и раннее предложение следующей серии",
+  "changelog": "HomeTV v2.6.44: ускорение и стабильность",
   "publishDate": "2026-11-11",
   "forceUpdate": false
 }
