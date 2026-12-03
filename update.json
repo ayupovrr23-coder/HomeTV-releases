@@ -1,9 +1,9 @@
 {
-  "versionCode": 191,
-  "versionName": "2.6.47",
+  "versionCode": 192,
+  "versionName": "2.6.48",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.47 — мгновенная загрузка каталога и разделов без ожидания рейтингов, обновлённая композиция обложки в карточке фильма на смартфоне",
+  "changelog": "HomeTV v2.6.48 — честное 1080p на аппаратном H.264 для Sony TV без тормозов и защита карточек/сериалов от подмены (Слово пацана, Душегубы)",
   "publishDate": "2026-11-11",
   "forceUpdate": false
 }
