@@ -8,4 +8,4 @@
 - **Манифест обновлений:** [update.json](https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/update.json)
 
 ### 📝 Изменения
-HomeTV v2.6.44: ускорение и стабильность
+HomeTV v2.6.45 — аппаратный H.264 на Sony TV, защита кэша от ложного onLowMemory, быстрое переключение разделов и точные метрики APP_PERF
