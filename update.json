@@ -1,9 +1,9 @@
 {
-  "versionCode": 198,
-  "versionName": "2.6.54",
+  "versionCode": 199,
+  "versionName": "2.6.55",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.54 (гармоничные подложки и оптимизация под TV)",
+  "changelog": "HomeTV v2.6.55 (оптимизация потоков и трейлеры Rutube)",
   "publishDate": "2026-11-11",
   "forceUpdate": false
 }
