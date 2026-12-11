@@ -1,9 +1,9 @@
 {
-  "versionCode": 195,
-  "versionName": "2.6.51",
+  "versionCode": 196,
+  "versionName": "2.6.52",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.51: исправлена обрезка рамок фокуса и наложения при скролле (Настройки, Фильтры, Карточка фильма), автовозврат к логотипу/названию в карточке фильма, автозагрузка фото актёров и новый двухколоночный экран карточки актёра",
+  "changelog": "HomeTV v2.6.52: адаптивный портретный экран карточки актёра для смартфонов (фото и данные сверху, факты и сетка фильмов ниже)",
   "publishDate": "2026-11-11",
   "forceUpdate": false
 }
