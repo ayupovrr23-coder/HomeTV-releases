@@ -1,6 +1,6 @@
 {
-  "versionCode": 197,
-  "versionName": "2.6.53",
+  "versionCode": 202,
+  "versionName": "2.6.58",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
   "changelog": "HomeTV v2.6.58 (build 202): параллельный опрос всех балансеров без блокировки волны 2 (Kodik, Alloha, Lumex, VoidBoost) и увеличенные таймауты потоков для «Узел смерти», «Питт» и др.",
