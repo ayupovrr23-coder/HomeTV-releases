@@ -1,6 +1,6 @@
 {
-  "versionCode": 197,
-  "versionName": "2.6.53",
+  "versionCode": 201,
+  "versionName": "2.6.57",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
   "changelog": "HomeTV v2.6.57 (build 201): база v2.6.56 (f69d92f) + телеметрия только в Firebase, оптимизация каталога/поиска/рекомендаций (2 ГБ ОЗУ), D-Pad без потери фокуса, окно актёра (имя под портретом, Фильмография + счётчик, сетка 2 колонки на смартфонах), названия серий в торрентах, позиционированные субтитры, загрузка без рамки, кнопка масштаба на смартфонах",
