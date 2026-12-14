@@ -1,9 +1,9 @@
 {
-  "versionCode": 200,
-  "versionName": "2.6.56",
+  "versionCode": 206,
+  "versionName": "2.6.62",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.56 (лёгкая новогодняя/зимняя тема до 1 февраля 2027)",
+  "changelog": "HomeTV v2.6.62 (build 206): новый современный шрифт Onest во всём приложении (ТВ и смартфоны, полная кириллица)",
   "publishDate": "2026-11-11",
   "forceUpdate": false
 }
