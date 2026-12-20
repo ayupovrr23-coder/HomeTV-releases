@@ -1,9 +1,9 @@
 {
-  "versionCode": 215,
-  "versionName": "2.6.71",
+  "versionCode": 216,
+  "versionName": "2.6.72",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.71 (215): честное HD-разрешение вертикальных постеров на смартфонах (1440x2160, защита кэша от low-res фолбэков, кэш textless-постеров по kpId и приоритет HD Кинопоиска вместо thumbs.filmix.my)",
+  "changelog": "HomeTV v2.6.72 (216): защита от отката HD-постера к низкому разрешению на смартфонах, полный апгрейд превью-URL Яндекса (/300x450, /200x300 -> /orig) и фиксация стартового HD-постера",
   "publishDate": "2026-11-11",
   "forceUpdate": false
 }
