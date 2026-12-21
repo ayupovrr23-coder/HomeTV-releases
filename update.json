@@ -1,9 +1,9 @@
 {
-  "versionCode": 218,
-  "versionName": "2.6.74",
+  "versionCode": 219,
+  "versionName": "2.6.75",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.74: фикс зависания/затемнения бэкдропов ТВ, кэш-first (торренты, рейтинги, OMDb/Fanart, постеры), смена онлайн-источников в плеере и фикс UI-фриза StudioDetector",
+  "changelog": "HomeTV v2.6.75: пересадка метаданных и новинок на PoiskKino v1.5/movie (1 запрос вместо 7) с авто-дозапросом бэкдропов STILL/Fanart и логотипов KP",
   "publishDate": "2026-11-11",
   "forceUpdate": false
 }
