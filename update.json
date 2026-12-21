@@ -1,9 +1,9 @@
 {
-  "versionCode": 217,
-  "versionName": "2.6.73",
+  "versionCode": 218,
+  "versionName": "2.6.74",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.73 (217): независимый от Filmix каталог Новинок (PoiskKino v1.4 + общий Firebase L2-кэш -> Vokino API -> Kinopoisk Unofficial), таймаут 2.5с на Filmix в поиске",
+  "changelog": "HomeTV v2.6.74: фикс зависания/затемнения бэкдропов ТВ, кэш-first (торренты, рейтинги, OMDb/Fanart, постеры), смена онлайн-источников в плеере и фикс UI-фриза StudioDetector",
   "publishDate": "2026-11-11",
   "forceUpdate": false
 }
