@@ -1,9 +1,9 @@
 {
-  "versionCode": 221,
-  "versionName": "2.6.77",
+  "versionCode": 222,
+  "versionName": "2.6.78",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.77: исправление PNG-логотипов в РФ (Яндекс/Fanart.tv вместо tmdb.org), HD-обложки и textless-постеры на смартфоне, единый кросс-раздельный кэш постеров/бэкдропов/логотипов по kpId, оптимизация сетевых запросов",
+  "changelog": "HomeTV v2.6.78: circuit-breaker для балансеров (авто-бан на 20 мин после 2 таймаутов), приоритет рабочих балансеров в каскаде, раннее кэширование потоков и статистика balancerStats в телеметрии",
   "publishDate": "2026-11-11",
   "forceUpdate": false
 }
