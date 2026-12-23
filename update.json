@@ -1,9 +1,9 @@
 {
-  "versionCode": 205,
-  "versionName": "2.6.61",
+  "versionCode": 224,
+  "versionName": "2.6.80",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.61 (build 205): убрана пелена CinemaAura поверх обложки на смартфонах (полноцветная обложка и плавный переход в #000000)",
+  "changelog": "HomeTV v2.6.80: единый каскад PoiskKino v1.5 + L1/L2 Firebase для Популярные/По рейтингу/По году (PNG-лого, бэкдропы, длительность, imdbId), резерв Vokino перед Filmix, лёгкий дисковый префетч соседа на ТВ, безопасный перезапуск TorrServer и телеметрия FREQUENT_BUFFERING",
   "publishDate": "2026-11-11",
   "forceUpdate": false
 }
