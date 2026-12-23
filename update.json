@@ -1,9 +1,9 @@
 {
-  "versionCode": 227,
-  "versionName": "2.6.83",
+  "versionCode": 228,
+  "versionName": "2.6.84",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.83 (227): Единое ядро кэша для TV и смартфона (мгновенный рендер метаданных/рейтингов/логотипа из всех входов, включая актёра, похожие, киносагу, историю и плеер), защита одноимённых фильмов (ранжирование PoiskKino/KP + полная проверка isRelationsConsistent), PoiskKino /v1.4/season в приоритете №1 для названий/дат серий + TVMaze статус, ключ SeriesSeasonsCache с kpId/year, убраны дубль FilmixExtractor, лишний Filmix-поиск и двойной OMDb.",
+  "changelog": "HomeTV v2.6.84 (228): Точечная догрузка названий серий (PoiskKino /v1.4/season 4с + KP/TVMaze резервы + 6ч cooldown) для сериалов из старого L0/L1/L2 кэша с пустым episodeTitles, исправлена разметка карточки серии item_series_episode.xml (убраны RelativeLayout и match_parent внутри wrap_content FrameLayout — рейтинг и качество больше не обрезаются и не перекрываются), Vokino опущен ниже KP Unofficial и отключён от записи в общий L1/L2 кэш.",
   "publishDate": "2026-11-11",
   "forceUpdate": false
 }
