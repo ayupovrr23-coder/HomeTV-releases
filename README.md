@@ -2,10 +2,10 @@
 Публичный репозиторий релизов и автообновлений HomeTV.
 
 ### 📥 Актуальная версия
-- **Версия:** `v2.6.90` (код сборки `234`)
-- **Размер APK:** `43.01 МБ`
+- **Версия:** `v2.6.91` (код сборки `235`)
+- **Размер APK:** `43.04 МБ`
 - **Прямая ссылка на скачивание:** [HomeTV.apk](https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk)
 - **Манифест обновлений:** [update.json](https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/update.json)
 
 ### 📝 Изменения
-HomeTV v2.6.90 (234) — Этап 1 (фиксы hero, сортировок и скорости каталога): телефон больше не затирает массив hero.urls от ТВ (пишет backdrop_primary через PATCH), запрещено попадание вертикальных/квадратных fallback-постеров и posterUrlPreview в hero, защита relations от перезаписи неполными данными. Сортировки каталога переведены на col_v3 с защитой L1/L2 и SWR от KP Unofficial asc и Vokino, исправлены быстрые пороги RATING desc (110 мс, топ классики без документалок) и RATING asc (128 мс, реальные 1.1+), двойная сортировка YEAR desc (533 мс, главные хиты 2026 г.), убрана пересортировка Популярных по рейтингу, сброс sortAscending в диалоге фильтров, убран лишний Filmix init из enrich(), SWR включён для всех 4 базовых вкладок, отменяемые запросы PoiskKino и быстрый retry ключей (5 с вместо 60 с).
+HomeTV v2.6.91 (235) — Этап 2 (умные рекомендации по оценкам 1–10): добавлен RecommendationTasteEngine с весами для оценок 1–10, time-decay, защитой популярных жанров и round-robin по всем сидам. Подключён сверхлёгкий батч PoiskKinoProvider.fetchTasteMetaBatch (25 фильмов за ~245 мс / 7,4 КБ), персональные рекомендации перенесены из shared_cache в /profiles/user/recommendations.json (гости строго локально, коллизии кириллицы устранены через SHA-256). Исправлена Полка 3 (реальные kpId/year/isSerial вместо year=0, isSerial=false), добавлены taste_hash, автообновление при возврате с экрана фильма после оценки, скрытие recent из рекомендаций и ускорение жанровых фильтров PoiskKino через votes.kp.
