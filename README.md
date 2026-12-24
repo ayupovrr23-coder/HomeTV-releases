@@ -2,10 +2,10 @@
 Публичный репозиторий релизов и автообновлений HomeTV.
 
 ### 📥 Актуальная версия
-- **Версия:** `v2.6.91` (код сборки `235`)
+- **Версия:** `v2.6.92` (код сборки `236`)
 - **Размер APK:** `43.04 МБ`
 - **Прямая ссылка на скачивание:** [HomeTV.apk](https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk)
 - **Манифест обновлений:** [update.json](https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/update.json)
 
 ### 📝 Изменения
-HomeTV v2.6.91 (235) — Этап 2 (умные рекомендации по оценкам 1–10): добавлен RecommendationTasteEngine с весами для оценок 1–10, time-decay, защитой популярных жанров и round-robin по всем сидам. Подключён сверхлёгкий батч PoiskKinoProvider.fetchTasteMetaBatch (25 фильмов за ~245 мс / 7,4 КБ), персональные рекомендации перенесены из shared_cache в /profiles/user/recommendations.json (гости строго локально, коллизии кириллицы устранены через SHA-256). Исправлена Полка 3 (реальные kpId/year/isSerial вместо year=0, isSerial=false), добавлены taste_hash, автообновление при возврате с экрана фильма после оценки, скрытие recent из рекомендаций и ускорение жанровых фильтров PoiskKino через votes.kp.
+HomeTV v2.6.92 (236) — Этап 3 (единая схема Firebase shared_cache/v2): добавлен SharedCacheV2 с плоским JSON (v=2, updated_at, запрет вечного ts=0), раздельными PATCH-узлами media/kp_id/{meta, images, ratings, seasons, ep_ratings}, разделением backdrops (ТВ) и backdrop_primary (смартфон), разделением m/s и TTL 90 д в id_map, TTL 30 д в v2/staff, добавлением ratingMpaa и limit=50 сезонов. Запись новых MD5 в legacy kp_raw/ остановлена (чтение сохранено для совместимости), добавлен read-only скрипт scripts/audit_legacy_firebase_cache.py.
