@@ -1,9 +1,9 @@
 {
-  "versionCode": 231,
-  "versionName": "2.6.87",
+  "versionCode": 232,
+  "versionName": "2.6.88",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.87 (231): Оптимизации скорости: 1) ленивый резерв балансеров в StreamsProvider (сначала Lift; Alloha/Kodik/Lumex/HDRezka/VoidBoost только при пустом Lift или forceRefresh, плюс исправлен проброс CancellationException при BACK); 2) stale-while-revalidate для 1-й страницы каталога (мгновенный показ кэша до 72 ч с тихим обновлением в фоне без срыва фокуса на ТВ); 3) параллельный PoiskKino /v1.4/season с fetchMovieDetail для сериалов и пропуск TCP-проверки SMB-роутера на сотовой сети.",
+  "changelog": "HomeTV v2.6.88 (232): Ускорение обложек на смартфоне (2 ГБ ТВ не затронут): 1) параллельный старт Fanart.tv textless-постера в onCreate() по initialImdbId/kpId без ожидания resolve(); 2) сохранение постеров каталога на смартфонах в нативном 600x900 и мгновенное переиспользование в loadBackdrop без повторного скачивания /orig; 3) плавный crossfade (TransitionDrawable 260 мс) вместо мигания через чёрный экран; 4) общий L2-кэш в Firebase shared_cache/fanart_vposter/kp_<id>.json для мгновенной подгрузки textless-URL на других устройствах.",
   "publishDate": "2026-11-11",
   "forceUpdate": false
 }
