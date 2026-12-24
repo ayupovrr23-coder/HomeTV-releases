@@ -1,9 +1,9 @@
 {
-  "versionCode": 233,
-  "versionName": "2.6.89",
+  "versionCode": 234,
+  "versionName": "2.6.90",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.89 (233): Общий Firebase L2-кэш для обложек, PNG-логотипов и бэкдропов на всех устройствах: добавлен бакет shared_cache/hero (urls, logo_url, poster_url, duration_min, genres, certification) с неразрушающим Firebase PATCH и локальным слиянием ключей; автозапись работает и на ТВ, и на смартфоне (без перезаписи TV-relations). Также в shared_cache/catalog теперь сохраняются backdropUrl и logoUrl из PoiskKino с мгновенным прогревом RAM при чтении L1/L2.",
+  "changelog": "HomeTV v2.6.90 (234) — Этап 1 (фиксы hero, сортировок и скорости каталога): телефон больше не затирает массив hero.urls от ТВ (пишет backdrop_primary через PATCH), запрещено попадание вертикальных/квадратных fallback-постеров и posterUrlPreview в hero, защита relations от перезаписи неполными данными. Сортировки каталога переведены на col_v3 с защитой L1/L2 и SWR от KP Unofficial asc и Vokino, исправлены быстрые пороги RATING desc (110 мс, топ классики без документалок) и RATING asc (128 мс, реальные 1.1+), двойная сортировка YEAR desc (533 мс, главные хиты 2026 г.), убрана пересортировка Популярных по рейтингу, сброс sortAscending в диалоге фильтров, убран лишний Filmix init из enrich(), SWR включён для всех 4 базовых вкладок, отменяемые запросы PoiskKino и быстрый retry ключей (5 с вместо 60 с).",
   "publishDate": "2026-11-11",
   "forceUpdate": false
 }
