@@ -1,9 +1,9 @@
 {
-  "versionCode": 229,
-  "versionName": "2.6.85",
+  "versionCode": 230,
+  "versionName": "2.6.86",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.85 (229): Честный round-robin по всем API-ключам PoiskKino (случайный старт + per-key cooldown 30 мин при 402/403 и 10 с при 429, TTL пула ключей 6ч, исчерпанный ключ перенесён в конец Firebase), все фильтры каталога (год/страна/жанр/рейтинг) переведены на PoiskKino v1.5/v1.4 с L0/L1/L2 кэшем (ограничение дозагрузки до page+2), добавлен circuit breaker 3 мин для kinopoiskapiunofficial.tech при таймаутах, скрыт бейдж качества в hero-панели каталога (качество остаётся на самой карточке).",
+  "changelog": "HomeTV v2.6.86 (230): Убрана анимация загрузки (спиннер) и подпись «• поиск» с кнопки «Торренты» на Android TV и смартфонах (удалён torques/torrentsBtnProgress из обоих layout, кнопка всегда отображает иконку магнита и «Торренты», а при нахождении торрентов подставляет доступное качество).",
   "publishDate": "2026-11-11",
   "forceUpdate": false
 }
