@@ -1,9 +1,9 @@
 {
-  "versionCode": 236,
-  "versionName": "2.6.92",
+  "versionCode": 237,
+  "versionName": "2.6.93",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.92 (236) — Этап 3 (единая схема Firebase shared_cache/v2): добавлен SharedCacheV2 с плоским JSON (v=2, updated_at, запрет вечного ts=0), раздельными PATCH-узлами media/kp_id/{meta, images, ratings, seasons, ep_ratings}, разделением backdrops (ТВ) и backdrop_primary (смартфон), разделением m/s и TTL 90 д в id_map, TTL 30 д в v2/staff, добавлением ratingMpaa и limit=50 сезонов. Запись новых MD5 в legacy kp_raw/ остановлена (чтение сохранено для совместимости), добавлен read-only скрипт scripts/audit_legacy_firebase_cache.py.",
+  "changelog": "HomeTV v2.6.93 (сборка 237): комплексная оптимизация кэша, обложек, SharedCacheV2 и надёжности балансеров",
   "publishDate": "2026-11-11",
   "forceUpdate": false
 }
