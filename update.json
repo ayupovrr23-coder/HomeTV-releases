@@ -1,9 +1,9 @@
 {
-  "versionCode": 251,
-  "versionName": "2.6.107",
+  "versionCode": 252,
+  "versionName": "2.6.108",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.107 (build 251): исправлена пустая карточка сериалов при переходе из Hero («Шерлок», «Игра престолов») — фильтрация /similars без года/типа и автокоррекция типа по точному kpId; добавлена проверка названия и автосамоисцеление отравленного kp_id_map («Слово пацана. Кровь на асфальте» -> 5304403 вместо «Шпион» 2022).",
+  "changelog": "HomeTV v2.6.108 (252): wsrv.nl перед thumbs.filmix.my, Metahub fallback по imdbId, Cloudflare DoH (1.1.1.1), экстракторы Kinovod и 1FanSerials (fallback), увеличен нижний отступ актёров на ТВ",
   "publishDate": "2026-12-27",
   "forceUpdate": false
 }
