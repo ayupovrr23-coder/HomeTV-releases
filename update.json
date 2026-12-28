@@ -1,9 +1,9 @@
 {
-  "versionCode": 253,
-  "versionName": "2.6.109",
+  "versionCode": 254,
+  "versionName": "2.6.110",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.109 (253): иконки без текста в меню кнопки Поиск, закреплённый логотип HomeTV по центру, плавные анимации переключения разделов",
-  "publishDate": "2026-12-27",
+  "changelog": "HomeTV v2.6.110 (254): исправлена кнопка поиска на смартфонах и выход одной кнопкой Назад из карточки фильма на TV",
+  "publishDate": "2026-12-28",
   "forceUpdate": false
 }
