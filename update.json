@@ -1,9 +1,9 @@
 {
-  "versionCode": 258,
-  "versionName": "2.6.114",
+  "versionCode": 259,
+  "versionName": "2.6.115",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.114 (258): при открытии меню Онлайн-источники в плеере теперь опрашиваются все балансеры (Lift HD + Kinovod)",
+  "changelog": "HomeTV v2.6.115 (259): приоритетный запуск Lift+Kinovod без очереди за мёртвыми балансерами, отменяемый awaitResponse(), 3 зеркала kinovod (.pro/.cc/.tv) и телеметрия KINOVOD_DIAG",
   "publishDate": "2026-12-29",
   "forceUpdate": false
 }
