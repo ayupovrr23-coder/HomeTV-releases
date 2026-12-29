@@ -1,9 +1,9 @@
 {
-  "versionCode": 263,
-  "versionName": "2.6.119",
+  "versionCode": 264,
+  "versionName": "2.6.120",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.119 (263): портреты актёров на ТВ теперь выполнены в виде вертикальных карточек такого же размера (132dp, 2:3), как карточки фильмов; добавлена плавная прокрутка вниз при спуске пультом на карточки (с аккуратным отступом 28dp от нижнего края экрана); кнопка «Смотреть» на ТВ переведена в новый золотой дизайн Cinema Pro V5",
+  "changelog": "HomeTV v2.6.120 (264): на экране карточки фильма Android TV вкладка «Описание» перенесена на первое место и выровнена по высоте с портретами актёров (с плавной прокруткой вниз при спуске пультом); рейтинги (КП/IMDb/RT/Моя) спущены под год, длительность и жанры",
   "publishDate": "2026-12-29",
   "forceUpdate": false
 }
