@@ -1,9 +1,9 @@
 {
-  "versionCode": 259,
-  "versionName": "2.6.115",
+  "versionCode": 260,
+  "versionName": "2.6.116",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.115 (259): приоритетный запуск Lift+Kinovod без очереди за мёртвыми балансерами, отменяемый awaitResponse(), 3 зеркала kinovod (.pro/.cc/.tv) и телеметрия KINOVOD_DIAG",
+  "changelog": "HomeTV v2.6.116 (260): в окне «Качество видео» теперь отображается название кодека вместо битрейта (1080p • H.264, 2160p • VP9 и др.) и скрыты дубликаты I-frame/trick-play потоков (например на Kinovod вместо 6 строк — 3); с нижней панели плеера Android TV убрана кнопка «Экран» (масштаб остался в меню «…»)",
   "publishDate": "2026-12-29",
   "forceUpdate": false
 }
