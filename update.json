@@ -1,9 +1,9 @@
 {
-  "versionCode": 260,
-  "versionName": "2.6.116",
+  "versionCode": 261,
+  "versionName": "2.6.117",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.116 (260): в окне «Качество видео» теперь отображается название кодека вместо битрейта (1080p • H.264, 2160p • VP9 и др.) и скрыты дубликаты I-frame/trick-play потоков (например на Kinovod вместо 6 строк — 3); с нижней панели плеера Android TV убрана кнопка «Экран» (масштаб остался в меню «…»)",
+  "changelog": "HomeTV v2.6.117 (261): цветовая схема Cinema Pro V5 (золотой акцент #FFBD62/#E5A03B и тёмно-графитовые поверхности #0D0E13/#1A1B20) перенесена со смартфона на весь интерфейс Android TV (Каталог, Поиск, Карточка, Плеер, Настройки); исправлено отображение прогресса просмотра на карточках серий (полупрозрачная золотая заливка слева направо на ТВ и полоска прогресса на смартфоне)",
   "publishDate": "2026-12-29",
   "forceUpdate": false
 }
