@@ -1,9 +1,9 @@
 {
-  "versionCode": 271,
-  "versionName": "2.6.127",
+  "versionCode": 272,
+  "versionName": "2.6.128",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.127: полная проверка D-Pad + фиксы Поиска, Оценки и AlertDialog",
-  "publishDate": "2026-12-30",
+  "changelog": "HomeTV v2.6.128: исправлена ошибка подписи при OTA-обновлении на Android TV",
+  "publishDate": "2026-12-31",
   "forceUpdate": false
 }
