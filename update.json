@@ -1,9 +1,9 @@
 {
-  "versionCode": 272,
-  "versionName": "2.6.128",
+  "versionCode": 273,
+  "versionName": "2.6.129",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.128: исправлена ошибка подписи при OTA-обновлении на Android TV",
+  "changelog": "HomeTV v2.6.129: исправлено проскакивание пунктов при D-Pad навигации налево",
   "publishDate": "2026-12-31",
   "forceUpdate": false
 }
