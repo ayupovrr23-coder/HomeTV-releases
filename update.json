@@ -1,9 +1,9 @@
 {
-  "versionCode": 273,
-  "versionName": "2.6.129",
+  "versionCode": 274,
+  "versionName": "2.6.130",
   "apkUrl": "https://raw.githubusercontent.com/ayupovrr23-coder/HomeTV-releases/main/HomeTV.apk",
   "githubReleaseUrl": "https://github.com/ayupovrr23-coder/HomeTV-releases/releases/latest/download/HomeTV.apk",
-  "changelog": "HomeTV v2.6.129: исправлено проскакивание пунктов при D-Pad навигации налево",
+  "changelog": "HomeTV v2.6.130 (274): мягкий ABR без ломки/зависания картинки + оптимизация буфера и памяти для Haier/MStar",
   "publishDate": "2026-12-31",
   "forceUpdate": false
 }
